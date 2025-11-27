@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Community - Anime Watch</title>
+    <link rel="stylesheet" href="../assets/css/style.css" />
+    <link rel="stylesheet" href="../assets/css/community.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  </head>
+  <body>
+    <div class="app">
+      <!-- SIDEBAR -->
+      <aside class="sidebar" aria-label="Sidebar">
+        <div class="logo">
+          <img src="../img/icon/icon-watch.png" alt="logo" />
+          WATCH
+        </div>
+
+        <div class="sidebar-menu">
+          <a href="../index.html">
+            <img src="../img/icon/icon-film.png" alt="film" />
+            Home</a
+          >
+          <a href="favorite.html">
+            <img src="../img/icon/icon-favorite.png" alt="favourite" />
+            Favourites</a
+          >
+          <a href="trending.html">
+            <img src="../img/icon/icon-trending.png" alt="trending" />
+            Trending</a
+          >
+          <a href="coming-soon.html">
+            <img src="../img/icon/icon-calendar.png" alt="calender" />
+            Coming soon</a
+          >
+          <br />
+          <a href="community.html" class="active">
+            <img src="../img/icon/icon-users.png" alt="community" />
+            Community</a
+          >
+          <a href="social.html">
+            <img src="../img/icon/icon-message.png" alt="sosial" />
+            Social</a
+          >
+        </div>
+
+        <div class="sidebar-footer">
+          <a href="settings.html">
+            <img src="../img/icon/icon-setting.png" alt="settings" />
+            Settings</a
+          >
+          <a href="#" onclick="logout(event)">
+            <img src="../img/icon/icon-log-out.png" alt="logout" />
+            Logout</a
+          >
+        </div>
+      </aside>
+
+      <!-- MAIN -->
+      <main class="main">
+        <!-- TOP NAV -->
+        <header class="top">
+          <nav class="menu">
+            <a href="#">Movies</a>
+            <a href="#">Series</a>
+          </nav>
+
+          <div class="top-actions">
+            <button class="icon-search">
+              <img src="../img/icon/icon-search.png" alt="search" />
+            </button>
+            <button class="icon-notif">
+              <img src="../img/icon/icon-bell.png" alt="bell" />
+            </button>
+            <div class="profile">
+              <img src="../img/icon/icon-users.png" alt="profile" />
+              <span>Users</span>
+            </div>
+          </div>
+        </header>
+
+        <!-- COMMUNITY SECTION -->
+        <section class="section community-section">
+          <h2>Join the Community</h2>
+
+          <div class="community-grid">
+            <div class="community-card">
+              <div class="community-card-icon"><i class="fas fa-users"></i></div>
+              <h3>Fan Groups</h3>
+              <p>Connect with other anime fans and join discussion groups</p>
+              <button
+                class="community-card-btn"
+                onclick="alert('Feature coming soon!')"
+              >
+                Join Groups
+              </button>
+            </div>
+
+            <div class="community-card">
+              <div class="community-card-icon"><i class="fas fa-comments"></i></div>
+              <h3>Forums</h3>
+              <p>Share your thoughts and discuss anime with the community</p>
+              <button
+                class="community-card-btn"
+                onclick="alert('Feature coming soon!')"
+              >
+                Visit Forums
+              </button>
+            </div>
+
+            <div class="community-card">
+              <div class="community-card-icon"><i class="fas fa-party-horn"></i></div>
+              <h3>Events</h3>
+              <p>Participate in anime events and contests</p>
+              <button
+                class="community-card-btn"
+                onclick="alert('Feature coming soon!')"
+              >
+                View Events
+              </button>
+            </div>
+
+            <div class="community-card">
+              <div class="community-card-icon"><i class="fas fa-trophy"></i></div>
+              <h3>Leaderboard</h3>
+              <p>See top contributors and anime enthusiasts</p>
+              <button
+                class="community-card-btn"
+                onclick="alert('Feature coming soon!')"
+              >
+                View Leaderboard
+              </button>
+            </div>
+
+            <div class="community-card">
+              <div class="community-card-icon"><i class="fas fa-pen"></i></div>
+              <h3>Reviews</h3>
+              <p>Read and write anime reviews</p>
+              <button
+                class="community-card-btn"
+                onclick="alert('Feature coming soon!')"
+              >
+                Write Review
+              </button>
+            </div>
+
+            <div class="community-card">
+              <div class="community-card-icon"><i class="fas fa-palette"></i></div>
+              <h3>Fan Art</h3>
+              <p>Share and explore fan art from the community</p>
+              <button
+                class="community-card-btn"
+                onclick="alert('Feature coming soon!')"
+              >
+                Browse Art
+              </button>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script>
+      function logout(e) {
+        e.preventDefault();
+        if (confirm("Are you sure you want to logout?")) {
+          localStorage.clear();
+          alert("Logged out successfully!");
+          window.location.href = "index.html";
+        }
+      }
+    </script>
+  </body>
+</html>

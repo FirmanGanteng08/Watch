@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Settings - Anime Watch</title>
+    <link rel="stylesheet" href="../assets/css/style.css" />
+    <link rel="stylesheet" href="../assets/css/settings.css" />
+  </head>
+  <body>
+    <div class="app">
+      <!-- SIDEBAR -->
+      <aside class="sidebar" aria-label="Sidebar">
+        <div class="logo">
+          <img src="../img/icon/icon-watch.png" alt="logo" />
+          WATCH
+        </div>
+
+        <div class="sidebar-menu">
+          <a href="../index.html">
+            <img src="../img/icon/icon-film.png" alt="film" />
+            Home</a
+          >
+          <a href="favorite.html">
+            <img src="../img/icon/icon-favorite.png" alt="favourite" />
+            Favourites</a
+          >
+          <a href="trending.html">
+            <img src="../img/icon/icon-trending.png" alt="trending" />
+            Trending</a
+          >
+          <a href="coming-soon.html">
+            <img src="../img/icon/icon-calendar.png" alt="calender" />
+            Coming soon</a
+          >
+          <br />
+          <a href="community.html">
+            <img src="../img/icon/icon-users.png" alt="community" />
+            Community</a
+          >
+          <a href="social.html">
+            <img src="../img/icon/icon-message.png" alt="sosial" />
+            Social</a
+          >
+        </div>
+
+        <div class="sidebar-footer">
+          <a href="settings.html" class="active">
+            <img src="../img/icon/icon-setting.png" alt="settings" />
+            Settings</a
+          >
+          <a href="#" onclick="logout(event)">
+            <img src="../img/icon/icon-log-out.png" alt="logout" />
+            Logout</a
+          >
+        </div>
+      </aside>
+
+      <!-- MAIN -->
+      <main class="main">
+        <!-- TOP NAV -->
+        <header class="top">
+          <nav class="menu">
+            <a href="#">Movies</a>
+            <a href="#">Series</a>
+          </nav>
+
+          <div class="top-actions">
+            <button class="icon-search">
+              <img src="../img/icon/icon-search.png" alt="search" />
+            </button>
+            <button class="icon-notif">
+              <img src="../img/icon/icon-bell.png" alt="bell" />
+            </button>
+            <div class="profile">
+              <img src="../img/icon/icon-users.png" alt="profile" />
+              <span>Users</span>
+            </div>
+          </div>
+        </header>
+
+        <!-- SETTINGS SECTION -->
+        <section class="section settings-section">
+          <h2>Settings</h2>
+
+          <!-- General Settings -->
+          <div class="settings-group">
+            <h3>General</h3>
+
+            <div class="settings-item">
+              <div class="settings-item-label">
+                <h4>Theme</h4>
+                <p>Choose your preferred theme</p>
+              </div>
+              <select
+                class="select-control"
+                onchange="changeSetting('theme', this.value)"
+              >
+                <option value="dark">Dark Mode</option>
+                <option value="light">Light Mode</option>
+                <option value="auto">Auto</option>
+              </select>
+            </div>
+
+            <div class="settings-item">
+              <div class="settings-item-label">
+                <h4>Language</h4>
+                <p>Select your language</p>
+              </div>
+              <select
+                class="select-control"
+                onchange="changeSetting('language', this.value)"
+              >
+                <option value="en">English</option>
+                <option value="id">Indonesian</option>
+                <option value="ja">Japanese</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Notification Settings -->
+          <div class="settings-group">
+            <h3>Notifications</h3>
+
+            <div class="settings-item">
+              <div class="settings-item-label">
+                <h4>Push Notifications</h4>
+                <p>Receive push notifications</p>
+              </div>
+              <div
+                class="toggle-switch active"
+                onclick="toggleSetting(this, 'pushNotif')"
+              ></div>
+            </div>
+
+            <div class="settings-item">
+              <div class="settings-item-label">
+                <h4>Email Notifications</h4>
+                <p>Receive updates via email</p>
+              </div>
+              <div
+                class="toggle-switch"
+                onclick="toggleSetting(this, 'emailNotif')"
+              ></div>
+            </div>
+
+            <div class="settings-item">
+              <div class="settings-item-label">
+                <h4>Release Alerts</h4>
+                <p>Get notified of new anime releases</p>
+              </div>
+              <div
+                class="toggle-switch active"
+                onclick="toggleSetting(this, 'releaseAlerts')"
+              ></div>
+            </div>
+          </div>
+
+          <!-- Privacy Settings -->
+          <div class="settings-group">
+            <h3>Privacy & Security</h3>
+
+            <div class="settings-item">
+              <div class="settings-item-label">
+                <h4>Private Profile</h4>
+                <p>Make your profile private</p>
+              </div>
+              <div
+                class="toggle-switch"
+                onclick="toggleSetting(this, 'privateProfile')"
+              ></div>
+            </div>
+
+            <div class="settings-item">
+              <div class="settings-item-label">
+                <h4>Data Collection</h4>
+                <p>Allow data collection for improvements</p>
+              </div>
+              <div
+                class="toggle-switch active"
+                onclick="toggleSetting(this, 'dataCollection')"
+              ></div>
+            </div>
+          </div>
+
+          <!-- Danger Zone -->
+          <div class="settings-group danger-zone">
+            <h3>Danger Zone</h3>
+
+            <div class="settings-item">
+              <div class="settings-item-label">
+                <h4>Clear All Favorites</h4>
+                <p>Permanently delete all your favorite anime</p>
+              </div>
+              <button class="btn-danger" onclick="clearFavorites()">
+                Clear
+              </button>
+            </div>
+
+            <div class="settings-item">
+              <div class="settings-item-label">
+                <h4>Logout</h4>
+                <p>Sign out from your account</p>
+              </div>
+              <button class="btn-danger" onclick="logout(event)">Logout</button>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script>
+      function toggleSetting(element, settingName) {
+        element.classList.toggle("active");
+        const isActive = element.classList.contains("active");
+        localStorage.setItem(
+          `setting_${settingName}`,
+          isActive ? "true" : "false"
+        );
+        alert(`${settingName} is now ${isActive ? "enabled" : "disabled"}`);
+      }
+
+      function changeSetting(settingName, value) {
+        localStorage.setItem(`setting_${settingName}`, value);
+        alert(`${settingName} changed to ${value}`);
+      }
+
+      function clearFavorites() {
+        if (
+          confirm(
+            "Are you sure you want to delete all favorites? This action cannot be undone."
+          )
+        ) {
+          localStorage.removeItem("favorites");
+          alert("All favorites have been cleared");
+        }
+      }
+
+      function logout(e) {
+        e.preventDefault();
+        if (confirm("Are you sure you want to logout?")) {
+          localStorage.clear();
+          alert("Logged out successfully!");
+          window.location.href = "index.html";
+        }
+      }
+
+      // Load settings on page load
+      window.addEventListener("DOMContentLoaded", () => {
+        const theme = localStorage.getItem("setting_theme") || "dark";
+        const pushNotif = localStorage.getItem("setting_pushNotif") !== "false";
+        const releaseAlerts =
+          localStorage.getItem("setting_releaseAlerts") !== "false";
+        const dataCollection =
+          localStorage.getItem("setting_dataCollection") !== "false";
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Coming Soon - Anime Watch</title>
+    <link rel="stylesheet" href="../assets/css/style.css" />
+    <link rel="stylesheet" href="../assets/css/coming-soon.css" />
+  </head>
+  <body>
+    <div class="app">
+      <!-- SIDEBAR -->
+      <aside class="sidebar" aria-label="Sidebar">
+        <div class="logo">
+          <img src="../img/icon/icon-watch.png" alt="logo" />
+          WATCH
+        </div>
+
+        <div class="sidebar-menu">
+          <a href="../index.html">
+            <img src="../img/icon/icon-film.png" alt="film" />
+            Home</a
+          >
+          <a href="favorite.html">
+            <img src="../img/icon/icon-favorite.png" alt="favourite" />
+            Favourites</a
+          >
+          <a href="trending.html">
+            <img src="../img/icon/icon-trending.png" alt="trending" />
+            Trending</a
+          >
+          <a href="coming-soon.html" class="active">
+            <img src="../img/icon/icon-calendar.png" alt="calender" />
+            Coming soon</a
+          >
+          <br />
+          <a href="community.html">
+            <img src="../img/icon/icon-users.png" alt="community" />
+            Community</a
+          >
+          <a href="social.html">
+            <img src="../img/icon/icon-message.png" alt="sosial" />
+            Social</a
+          >
+        </div>
+
+        <div class="sidebar-footer">
+          <a href="settings.html">
+            <img src="../img/icon/icon-setting.png" alt="settings" />
+            Settings</a
+          >
+          <a href="#" onclick="logout(event)">
+            <img src="../img/icon/icon-log-out.png" alt="logout" />
+            Logout</a
+          >
+        </div>
+      </aside>
+
+      <!-- MAIN -->
+      <main class="main">
+        <!-- TOP NAV -->
+        <header class="top">
+          <nav class="menu">
+            <a href="#">Movies</a>
+            <a href="#">Series</a>
+          </nav>
+
+          <div class="top-actions">
+            <button class="icon-search">
+              <img src="../img/icon/icon-search.png" alt="search" />
+            </button>
+            <button class="icon-notif">
+              <img src="../img/icon/icon-bell.png" alt="bell" />
+            </button>
+            <div class="profile">
+              <img src="../img/icon/icon-users.png" alt="profile" />
+              <span>Users</span>
+            </div>
+          </div>
+        </header>
+
+        <!-- COMING SOON SECTION -->
+        <section class="section coming-soon-section">
+          <div class="coming-soon-icon">🎬</div>
+          <h2>Coming Soon!</h2>
+          <p>
+            New anime releases and exciting content are being prepared for you.
+            Stay tuned for updates!
+          </p>
+          <a href="../index.html">← Back to Home</a>
+        </section>
+      </main>
+    </div>
+
+    <script>
+      function logout(e) {
+        e.preventDefault();
+        if (confirm("Are you sure you want to logout?")) {
+          localStorage.clear();
+          alert("Logged out successfully!");
+          window.location.href = "index.html";
+        }
+      }
+    </script>
+  </body>
+</html>

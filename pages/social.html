@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Social - Anime Watch</title>
+    <link rel="stylesheet" href="../assets/css/style.css" />
+    <link rel="stylesheet" href="../assets/css/social.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  </head>
+  <body>
+    <div class="app">
+      <!-- SIDEBAR -->
+      <aside class="sidebar" aria-label="Sidebar">
+        <div class="logo">
+          <img src="../img/icon/icon-watch.png" alt="logo" />
+          WATCH
+        </div>
+
+        <div class="sidebar-menu">
+          <a href="../index.html">
+            <img src="../img/icon/icon-film.png" alt="film" />
+            Home</a
+          >
+          <a href="favorite.html">
+            <img src="../img/icon/icon-favorite.png" alt="favourite" />
+            Favourites</a
+          >
+          <a href="trending.html">
+            <img src="../img/icon/icon-trending.png" alt="trending" />
+            Trending</a
+          >
+          <a href="coming-soon.html">
+            <img src="../img/icon/icon-calendar.png" alt="calender" />
+            Coming soon</a
+          >
+          <br />
+          <a href="community.html">
+            <img src="../img/icon/icon-users.png" alt="community" />
+            Community</a
+          >
+          <a href="social.html" class="active">
+            <img src="../img/icon/icon-message.png" alt="sosial" />
+            Social</a
+          >
+        </div>
+
+        <div class="sidebar-footer">
+          <a href="settings.html">
+            <img src="../img/icon/icon-setting.png" alt="settings" />
+            Settings</a
+          >
+          <a href="#" onclick="logout(event)">
+            <img src="../img/icon/icon-log-out.png" alt="logout" />
+            Logout</a
+          >
+        </div>
+      </aside>
+
+      <!-- MAIN -->
+      <main class="main">
+        <!-- TOP NAV -->
+        <header class="top">
+          <nav class="menu">
+            <a href="#">Movies</a>
+            <a href="#">Series</a>
+          </nav>
+
+          <div class="top-actions">
+            <button class="icon-search">
+              <img src="../img/icon/icon-search.png" alt="search" />
+            </button>
+            <button class="icon-notif">
+              <img src="../img/icon/icon-bell.png" alt="bell" />
+            </button>
+            <div class="profile">
+              <img src="../img/icon/icon-users.png" alt="profile" />
+              <span>Users</span>
+            </div>
+          </div>
+        </header>
+
+        <!-- SOCIAL SECTION -->
+        <section class="section social-section">
+          <h2>Follow Us on Social Media</h2>
+
+          <div class="social-platforms">
+            <div class="social-platform-card">
+              <div class="social-platform-header">
+                <div class="social-platform-icon"><i class="fab fa-facebook"></i></div>
+                <h3>Facebook</h3>
+                <p>Connect with us</p>
+              </div>
+              <div class="social-platform-content">
+                <p>
+                  Join our Facebook community to get updates, news, and
+                  exclusive content about your favorite anime.
+                </p>
+                <a
+                  href="#"
+                  onclick="alert('Follow us on Facebook!')"
+                  class="social-platform-link"
+                  >Follow</a
+                >
+              </div>
+            </div>
+
+            <div class="social-platform-card">
+              <div class="social-platform-header">
+                <div class="social-platform-icon"><i class="fab fa-twitter"></i></div>
+                <h3>Twitter</h3>
+                <p>Latest updates</p>
+              </div>
+              <div class="social-platform-content">
+                <p>
+                  Stay updated with the latest anime news, reviews, and trending
+                  topics on our Twitter.
+                </p>
+                <a
+                  href="#"
+                  onclick="alert('Follow us on Twitter!')"
+                  class="social-platform-link"
+                  >Follow</a
+                >
+              </div>
+            </div>
+
+            <div class="social-platform-card">
+              <div class="social-platform-header">
+                <div class="social-platform-icon"><i class="fab fa-instagram"></i></div>
+                <h3>Instagram</h3>
+                <p>Visual content</p>
+              </div>
+              <div class="social-platform-content">
+                <p>
+                  Discover beautiful anime art, screenshots, and fan content
+                  from our Instagram community.
+                </p>
+                <a
+                  href="#"
+                  onclick="alert('Follow us on Instagram!')"
+                  class="social-platform-link"
+                  >Follow</a
+                >
+              </div>
+            </div>
+
+            <div class="social-platform-card">
+              <div class="social-platform-header">
+                <div class="social-platform-icon"><i class="fab fa-youtube"></i></div>
+                <h3>YouTube</h3>
+                <p>Video content</p>
+              </div>
+              <div class="social-platform-content">
+                <p>
+                  Watch anime reviews, trailers, and curated content on our
+                  YouTube channel.
+                </p>
+                <a
+                  href="#"
+                  onclick="alert('Subscribe on YouTube!')"
+                  class="social-platform-link"
+                  >Subscribe</a
+                >
+              </div>
+            </div>
+
+            <div class="social-platform-card">
+              <div class="social-platform-header">
+                <div class="social-platform-icon"><i class="fab fa-discord"></i></div>
+                <h3>Discord</h3>
+                <p>Live chat</p>
+              </div>
+              <div class="social-platform-content">
+                <p>
+                  Join our Discord server to chat with anime fans in real-time.
+                </p>
+                <a
+                  href="#"
+                  onclick="alert('Join our Discord!')"
+                  class="social-platform-link"
+                  >Join</a
+                >
+              </div>
+            </div>
+
+            <div class="social-platform-card">
+              <div class="social-platform-header">
+                <div class="social-platform-icon"><i class="fab fa-tiktok"></i></div>
+                <h3>TikTok</h3>
+                <p>Short videos</p>
+              </div>
+              <div class="social-platform-content">
+                <p>
+                  Check out trending anime clips and memes on our TikTok
+                  account.
+                </p>
+                <a
+                  href="#"
+                  onclick="alert('Follow us on TikTok!')"
+                  class="social-platform-link"
+                  >Follow</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="social-stats">
+            <div class="stat-box">
+              <h4>50K+</h4>
+              <p>Followers</p>
+            </div>
+            <div class="stat-box">
+              <h4>100K+</h4>
+              <p>Anime Fans</p>
+            </div>
+            <div class="stat-box">
+              <h4>5K+</h4>
+              <p>Daily Active Users</p>
+            </div>
+            <div class="stat-box">
+              <h4>24/7</h4>
+              <p>Support</p>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script>
+      function logout(e) {
+        e.preventDefault();
+        if (confirm("Are you sure you want to logout?")) {
+          localStorage.clear();
+          alert("Logged out successfully!");
+          window.location.href = "index.html";
+        }
+      }
+    </script>
+  </body>
+</html>
